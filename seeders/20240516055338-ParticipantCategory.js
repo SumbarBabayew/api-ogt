@@ -1,0 +1,152 @@
+"use strict";
+const bcrypt = require("bcryptjs");
+require('dotenv').config();
+module.exports = {
+  up: async (queryInterface, DataTypes) => {
+    await queryInterface.bulkInsert(
+      "ParticipantCategories",
+      [
+        {
+          nameEn: "National companies",
+          nameRu: "Национальные компании",
+          nameX: "Milli kompaniýalar",
+          orderNumber: 1,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Financial institutions and banks",
+          nameRu: "Финансовые учреждения и банки",
+          nameX: "Maliýe guramalary we banklar",
+          orderNumber: 2,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Universities and research centers",
+          nameRu: "Университеты и исследовательские центры",
+          nameX: "Uniwersitetler we gözleg merkezleri",
+          orderNumber: 3,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Press",
+          nameRu: "Пресса",
+          nameX: "Köpçülikleýin habar beriş serişdeleri",
+          orderNumber: 4,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "International organizations",
+          nameRu: "Международные организации",
+          nameX: "Halkara guramalar",
+          orderNumber: 5,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Diplomatic missions on the territory of Turkmenistan",
+          nameRu: "Дипломатические представительства на территории Туркменистана",
+          nameX: "Türkmenistanyň çägindäki diplomatik wekilhanalar",
+          orderNumber: 6,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Government structures",
+          nameRu: "Государственные структуры",
+          nameX: "Döwlet gurluş edaralary",
+          orderNumber: 7,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "International сompanies",
+          nameRu: "Международные компании",
+          nameX: "Halkara kompaniýalar",
+          orderNumber: 8,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "National organizations and ministries",
+          nameRu: "Национальные организации и министерства",
+          nameX: "Halkara guramalar we ministrlikler",
+          orderNumber: 9,
+          eventId: 2,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Diplomatic missions in Turkmenistan and international organizations",
+          nameRu: "Дипломатические представительства в Туркменистане и международные организации",
+          nameX: "Türkmenistandaky diplomatik wekilhanalar we halkara guramalar",
+          orderNumber: 10,
+          eventId: 2,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "International сompanies",
+          nameRu: "Международные компании",
+          nameX: "Halkara kompaniýalar",
+          orderNumber: 11,
+          eventId: 2,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "National companies",
+          nameRu: "Национальные компании",
+          nameX: "Milli kompaniýalar",
+          orderNumber: 12,
+          eventId: 2,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Financial institutions and banks",
+          nameRu: "Финансовые учреждения и банки",
+          nameX: "Maliýe guramalary we banklar",
+          orderNumber: 13,
+          eventId: 2,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Universities and research centers",
+          nameRu: "Университеты и исследовательские центры",
+          nameX: "Uniwersitetler we gözleg merkezleri",
+          orderNumber: 14,
+          eventId: 2,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        },
+        {
+          nameEn: "Press",
+          nameRu: "Пресса",
+          nameX: "Köpçülikleýin habar beriş serişdeleri",
+          orderNumber: 15,
+          eventId: 1,
+          createdAt: DataTypes.fn("now"),
+          updatedAt: DataTypes.fn("now"),
+        }
+      ],
+      {}
+    );
+  },
+
+  down: async (queryInterface, Sequelize) => {
+    await queryInterface.bulkDelete("ParticipantCategories", null, {});
+  },
+};
